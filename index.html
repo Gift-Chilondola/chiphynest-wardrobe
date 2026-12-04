@@ -1,361 +1,212 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>CHIPHYNEST WARDROBE - COLLECTION MENU</title>
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-        <script src="https://cdn.tailwindcss.com"></script>
-        <script src="https://kit.fontawesome.com/a2f7c9f4c0.js" crossorigin="anonymous"></script>
-        <link rel="stylesheet" href="style.css">
-    </head>
-    <body class="bg-amber-50" style="font-family: 'Inter', sans-serif;">
-        <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 bg-amber-800 text-white px-4 py-2 rounded">Skip to main content</a>
-        <header role="banner" class="mx-auto max-w-6xl px-4 pt-4 sm:px-6 lg:px-8">
-            <div class="brand text-center space-y-2">
-                <h1 class="text-3xl font-semibold sm:text-4xl lg:text-5xl" style="font-family: 'Playfair Display', serif;">CHIPHYNEST WARDROBE</h1>
-                <p class="text-sm text-sky-600 sm:text-base">Dressing With Dignity, Designed For You</p>
-            </div>
-            <div class="relative py-3">
-                <button id="menu-toggle" class="ml-auto flex h-11 w-11 flex-col items-center justify-center gap-1.5 rounded-xl bg-[#9A6038] text-white shadow-lg transition hover:bg-[#7A4727] focus:outline-none focus:ring-2 focus:ring-[#A66A3F] focus:ring-offset-2" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="site-menu">
-                    <span class="block h-0.5 w-6 rounded bg-white"></span>
-                    <span class="block h-0.5 w-6 rounded bg-white"></span>
-                    <span class="block h-0.5 w-6 rounded bg-white"></span>
-                </button>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f4ed">
+  <meta name="description" content="Discover refined wardrobe essentials and personal styling from Chiphynest Wardrobe. Browse the collection and ask about availability on WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Chiphynest Wardrobe | Style, thoughtfully chosen">
+  <meta property="og:description" content="Refined wardrobe essentials, modest fashion and personal styling. Browse the collection and get in touch.">
+  <meta property="og:url" content="https://gift-chilondola.github.io/chiphynest-wardrobe/">
+  <meta property="og:image" content="https://gift-chilondola.github.io/chiphynest-wardrobe/images/dress1.jpg.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://gift-chilondola.github.io/chiphynest-wardrobe/">
+  <title>Chiphynest Wardrobe | Style, thoughtfully chosen</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#home" aria-label="Chiphynest Wardrobe home">
+        <span class="brand-mark" aria-hidden="true">C</span>
+        <span class="brand-copy">
+          <span class="brand-name">CHIPHYNEST</span>
+          <span class="brand-subtitle">WARDROBE</span>
+        </span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu" aria-label="Open navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-menu" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#collections">Collections</a>
+        <a href="#our-story">Our story</a>
+        <a href="#how-to-shop">How to shop</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-cta" href="https://wa.me/260966406892?text=Hello%20Chiphynest%20Wardrobe%2C%20I%20would%20like%20styling%20assistance." target="_blank" rel="noopener noreferrer">Chat with us</a>
+      </nav>
+    </div>
+  </header>
 
-                <nav id="site-menu" class="category-nav absolute right-0 z-50 mt-2 hidden w-full max-w-xs flex-col gap-2 rounded-2xl border border-[#D8C7AD] bg-[#FFFDF9] p-3 shadow-2xl sm:w-80" aria-label="Main and shop navigation">
-                    <a class="flex items-center gap-3 rounded-xl px-4 py-3 text-sm font-semibold text-[#7A4727] transition hover:bg-[#F8EFE4] focus:outline-none focus:ring-2 focus:ring-[#A66A3F]" href="#home"><i class="fas fa-home w-5 text-[#A66A3F]" aria-hidden="true"></i>Home</a>
-                    <a class="flex items-center gap-3 rounded-xl px-4 py-3 text-sm font-semibold text-[#7A4727] transition hover:bg-[#F8EFE4] focus:outline-none focus:ring-2 focus:ring-[#A66A3F]" href="#about"><i class="fas fa-info-circle w-5 text-[#A66A3F]" aria-hidden="true"></i>About</a>
-                    <a class="flex items-center gap-3 rounded-xl px-4 py-3 text-sm font-semibold text-[#7A4727] transition hover:bg-[#F8EFE4] focus:outline-none focus:ring-2 focus:ring-[#A66A3F]" href="#projects"><i class="fas fa-project-diagram w-5 text-[#A66A3F]" aria-hidden="true"></i>Projects</a>
-                    <a class="flex items-center gap-3 rounded-xl px-4 py-3 text-sm font-semibold text-[#7A4727] transition hover:bg-[#F8EFE4] focus:outline-none focus:ring-2 focus:ring-[#A66A3F]" href="#services"><i class="fas fa-hands-helping w-5 text-[#A66A3F]" aria-hidden="true"></i>Services</a>
-                    <a class="flex items-center gap-3 rounded-xl px-4 py-3 text-sm font-semibold text-[#7A4727] transition hover:bg-[#F8EFE4] focus:outline-none focus:ring-2 focus:ring-[#A66A3F]" href="#contact"><i class="fas fa-phone-alt w-5 text-[#A66A3F]" aria-hidden="true"></i>Contact</a>
-                    <hr class="border-[#D8C7AD]">
-                    <a class="flex items-center gap-3 rounded-xl px-4 py-3 text-sm font-semibold text-[#7A4727] transition hover:bg-[#F8EFE4] focus:outline-none focus:ring-2 focus:ring-[#A66A3F]" href="#smart-trousers" aria-label="Shop Smart Trousers collection"><i class="fas fa-user-tie w-5 text-[#A66A3F]" aria-hidden="true"></i>Trousers</a>
-                    <a class="flex items-center gap-3 rounded-xl px-4 py-3 text-sm font-semibold text-[#7A4727] transition hover:bg-[#F8EFE4] focus:outline-none focus:ring-2 focus:ring-[#A66A3F]" href="#smart-polo-shirts" aria-label="Shop Smart Polo Shirts collection"><i class="fas fa-tshirt w-5 text-[#A66A3F]" aria-hidden="true"></i>Polo Shirts</a>
-                    <a class="flex items-center gap-3 rounded-xl px-4 py-3 text-sm font-semibold text-[#7A4727] transition hover:bg-[#F8EFE4] focus:outline-none focus:ring-2 focus:ring-[#A66A3F]" href="#modest-long-dresses" aria-label="Shop Modest Long Dresses collection"><i class="fas fa-gem w-5 text-[#A66A3F]" aria-hidden="true"></i>Dresses</a>
-                    <a class="flex items-center gap-3 rounded-xl px-4 py-3 text-sm font-semibold text-[#7A4727] transition hover:bg-[#F8EFE4] focus:outline-none focus:ring-2 focus:ring-[#A66A3F]" href="#smart-shoes" aria-label="Shop Smart Shoes collection"><i class="fas fa-shoe-prints w-5 text-[#A66A3F]" aria-hidden="true"></i>Shoes</a>
-                </nav>
-            </div>
-        </header>
-        <main class="menu-container container mx-auto max-w-6xl p-4 sm:p-6 lg:p-8" id="main-content" role="main">
-            <section id="home" class="welcome-hero mb-6 rounded-3xl border border-sky-300/50 p-4 shadow-sm sm:p-6 lg:p-8">
-                <div class="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
-                    <div class="max-w-2xl space-y-4">
-                        <p class="text-sm font-semibold uppercase tracking-[0.2em] text-sky-400">Welcome to Chiphynest</p>
-                        <h2 class="text-3xl font-semibold text-sky-300" style="font-family: 'Playfair Display', serif;">Elegant wardrobe solutions crafted with confidence,care and respect </h2>
-                        <p class="text-sky-100">We bring together your best outfits, thoughtful styling, and premium service for clients who value dignity, comfort, and timeless presence.</p>
-                        <div class="flex flex-wrap gap-3">
-                            <a class="rounded-full bg-amber-800 px-5 py-3 text-sm font-semibold text-white transition hover:bg-amber-700" href="#contact">Book a Consultation</a>
-                            <a class="rounded-full border border-amber-300 bg-white px-5 py-3 text-sm font-semibold text-amber-900 transition hover:bg-amber-50" href="#projects">View Projects</a>
-                        </div>
-                    </div>
-                    <div class="rounded-3xl border border-sky-300/20 bg-slate-900/90 p-5 shadow-sm">
-                        <p class="text-sm font-semibold text-sky-400">Our Promise</p>
-                        <p class="mt-2 text-sm text-sky-100">Refined pieces, reliable communication, and a boutique experience tailored to your best wardrobe choices.</p>
-                    </div>
-                </div>
-            </section>
+  <main id="main-content">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <p class="eyebrow">Dressing with dignity, designed for you</p>
+        <h1 id="hero-title">A wardrobe that feels like <em>you.</em></h1>
+        <p class="hero-description">Explore thoughtfully chosen pieces and personal styling for the moments that matter. Find your look, then speak with us directly about fit and availability.</p>
+        <div class="hero-actions">
+          <a class="button button-light" href="#collections">Explore the collection <span aria-hidden="true">→</span></a>
+          <a class="button button-outline" href="https://wa.me/260966406892?text=Hello%20Chiphynest%20Wardrobe%2C%20I%20would%20like%20a%20styling%20consultation." target="_blank" rel="noopener noreferrer">Book a styling conversation</a>
+        </div>
+        <p class="hero-note">Personal guidance <span aria-hidden="true">·</span> Curated essentials <span aria-hidden="true">·</span> Direct WhatsApp enquiries</p>
+      </div>
+      <div class="hero-stamp" aria-label="Chiphynest Wardrobe, considered style">
+        <span>CH</span>
+        <span>Considered<br>style</span>
+      </div>
+    </section>
 
-            <section id="about" class="mb-6 rounded-3xl border border-sky-400/20 bg-slate-900/90 p-4 shadow-sm sm:p-6 lg:p-8">
-                <h3 class="text-2xl font-semibold text-sky-200" style="font-family: 'Playfair Display', serif;">About Us</h3>
-                <p class="mt-3 max-w-3xl text-sky-100">Chiphynest Wardrobe is dedicated to creating polished, dignified boutique experiences for every client. Our collections combine timeless elegance, professional styling, and a personal touch that makes each visit memorable.</p>
-            </section>
+    <section class="benefits" aria-label="The Chiphynest experience">
+      <article><span class="benefit-number">01</span><div><h2>Considered pieces</h2><p>Versatile styles selected with care.</p></div></article>
+      <article><span class="benefit-number">02</span><div><h2>Personal guidance</h2><p>Thoughtful help choosing your look.</p></div></article>
+      <article><span class="benefit-number">03</span><div><h2>Direct conversation</h2><p>Ask us about current availability.</p></div></article>
+    </section>
 
-            <section id="projects" class="hidden mb-6 rounded-3xl border border-sky-300/20 bg-slate-900/90 p-4 shadow-sm sm:p-6 lg:p-8">
-                <h3 class="text-2xl font-semibold text-sky-200" style="font-family: 'Playfair Display', serif;">Featured Projects</h3>
-                <div class="mt-6 grid gap-4 md:grid-cols-2 xl:grid-cols-4">
-                    <article class="rounded-2xl border border-slate-700 bg-slate-950/80 p-4">
-                        <h4 class="font-semibold text-sky-300">Executive Styling</h4>
-                        <p class="mt-2 text-sm text-sky-100">A sharp wardrobe refresh for professionals seeking confidence and sophistication.</p>
-                    </article>
-                    <article class="rounded-2xl border border-slate-700 bg-slate-950/80 p-4">
-                        <h4 class="font-semibold text-sky-300">Event Ready Looks</h4>
-                        <p class="mt-2 text-sm text-sky-100">Elegant outfit planning for church meetings, weddings, business conferences, and special occasions.</p>
-                    </article>
-                    <article class="rounded-2xl border border-slate-700 bg-slate-950/80 p-4">
-                        <h4 class="font-semibold text-sky-300">Wardrobe Curation</h4>
-                        <p class="mt-2 text-sm text-sky-100">Curated collections that blend versatility, comfort, and refined detail.</p>
-                    </article>
-                    <article class="rounded-2xl border border-slate-700 bg-slate-950/80 p-4">
-                        <h4 class="font-semibold text-sky-300">Boutique Consultation</h4>
-                        <p class="mt-2 text-sm text-sky-100">Personalized guidance for selecting timeless pieces for you.</p>
-                    </article>
-                </div>
-            </section>
+    <section class="section collections" id="collections" aria-labelledby="collections-title">
+      <div class="section-heading">
+        <p class="eyebrow">Find your next favourite</p>
+        <h2 id="collections-title">The collection</h2>
+        <p>Wardrobe staples and occasion pieces, chosen to bring ease and confidence to getting dressed.</p>
+      </div>
 
-            <section id="services" class="mb-6 rounded-3xl border border-sky-300/20 bg-slate-900/90 p-4 shadow-sm sm:p-6 lg:p-8">
-                <h3 class="text-2xl font-semibold text-sky-200" style="font-family: 'Playfair Display', serif;">Our Services</h3>
-                <div class="mt-6 grid gap-4 md:grid-cols-2">
-                    <article class="rounded-2xl border border-slate-700 bg-slate-950/80 p-4">
-                        <h4 class="font-semibold text-sky-300">Personal Styling</h4>
-                        <p class="mt-2 text-sm text-sky-100">Tailored wardrobe recommendations that highlight your best features and fit.</p>
-                    </article>
-                    <article class="rounded-2xl border border-slate-700 bg-slate-950/80 p-4">
-                        <h4 class="font-semibold text-sky-300">Collection Support</h4>
-                        <p class="mt-2 text-sm text-sky-100">Assistance selecting outfits, fabrics, and accessories that work beautifully together.</p>
-                    </article>
-                </div>
-            </section>
+      <nav class="collection-nav" aria-label="Browse collections">
+        <a href="#smart-trousers">Trousers</a>
+        <a href="#smart-polo-shirts">Polo shirts</a>
+        <a href="#modest-long-dresses">Dresses</a>
+        <a href="#smart-shoes">Shoes</a>
+      </nav>
 
-            <section class="mb-6 rounded-3xl border border-sky-300/20 bg-slate-900/90 p-4 shadow-sm sm:p-6">
-                <div class="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
-                    <div>
-                        <h3 class="text-xl font-semibold" style="font-family: 'Playfair Display', serif;">Featured Looks</h3>
-                        <p class="text-sm text-sky-100">Browse our signature wardrobe highlights from one image slider.</p>
-                    </div>
-                    <div class="flex gap-2">
-                        <button id="slider-prev" class="rounded-full border border-amber-300 bg-amber-50 px-3 py-2 text-amber-800" type="button" aria-label="Show previous slide"><i class="fas fa-chevron-left"></i></button>
-                        <button id="slider-next" class="rounded-full border border-amber-300 bg-amber-50 px-3 py-2 text-amber-800" type="button" aria-label="Show next slide"><i class="fas fa-chevron-right"></i></button>
-                    </div>
-                </div>
-                <div class="mt-4 overflow-hidden rounded-2xl">
-                    <div id="image-slider" class="relative h-72 md:h-96"></div>
-                </div>
-            </section>
+      <section class="product-section" id="smart-trousers" aria-labelledby="trousers-title">
+        <div class="product-heading"><div><p class="eyebrow">Everyday, elevated</p><h3 id="trousers-title">Smart trousers</h3></div><p>Refined cuts in versatile colours.</p></div>
+        <div class="product-grid">
+          <article class="product-card"><img src="images/loopless-trousers.jpg.jpg" alt="Black loopless trousers" loading="lazy" decoding="async"><div class="product-info"><h4>Black loopless trousers</h4><a class="product-link" data-product="Black loopless trousers" href="https://wa.me/260966406892">Ask about this piece <span aria-hidden="true">→</span></a></div></article>
+          <article class="product-card"><img src="images/loopless-blue.jpg" alt="Blue loopless trousers" loading="lazy" decoding="async"><div class="product-info"><h4>Blue loopless trousers</h4><a class="product-link" data-product="Blue loopless trousers" href="https://wa.me/260966406892">Ask about this piece <span aria-hidden="true">→</span></a></div></article>
+          <article class="product-card"><img src="images/loopless-black.jpg" alt="Black tailored loopless trousers" loading="lazy" decoding="async"><div class="product-info"><h4>Black tailored trousers</h4><a class="product-link" data-product="Black tailored trousers" href="https://wa.me/260966406892">Ask about this piece <span aria-hidden="true">→</span></a></div></article>
+          <article class="product-card"><img src="images/loopless-charcoal.jpg" alt="Charcoal loopless trousers" loading="lazy" decoding="async"><div class="product-info"><h4>Charcoal loopless trousers</h4><a class="product-link" data-product="Charcoal loopless trousers" href="https://wa.me/260966406892">Ask about this piece <span aria-hidden="true">→</span></a></div></article>
+          <article class="product-card"><img src="images/jersey-blue.jpg" alt="Blue jersey trousers" loading="lazy" decoding="async"><div class="product-info"><h4>Blue jersey trousers</h4><a class="product-link" data-product="Blue jersey trousers" href="https://wa.me/260966406892">Ask about this piece <span aria-hidden="true">→</span></a></div></article>
+          <article class="product-card"><img src="images/jersey-darkb.jpg" alt="Dark blue jersey trousers" loading="lazy" decoding="async"><div class="product-info"><h4>Dark blue jersey trousers</h4><a class="product-link" data-product="Dark blue jersey trousers" href="https://wa.me/260966406892">Ask about this piece <span aria-hidden="true">→</span></a></div></article>
+          <article class="product-card"><img src="images/jersey-brown.jpg" alt="Brown jersey trousers" loading="lazy" decoding="async"><div class="product-info"><h4>Brown jersey trousers</h4><a class="product-link" data-product="Brown jersey trousers" href="https://wa.me/260966406892">Ask about this piece <span aria-hidden="true">→</span></a></div></article>
+          <article class="product-card"><img src="images/jersey-grey.jpg" alt="Grey jersey trousers" loading="lazy" decoding="async"><div class="product-info"><h4>Grey jersey trousers</h4><a class="product-link" data-product="Grey jersey trousers" href="https://wa.me/260966406892">Ask about this piece <span aria-hidden="true">→</span></a></div></article>
+        </div>
+      </section>
 
-            <section id="smart-trousers" class="hidden collection-section space-y-6">
-                <div class="section-header space-y-2">
-                    <h3 class="text-xl font-semibold flex items-center gap-2" style="font-family: 'Playfair Display', serif;"><i class="fas fa-user-tie text-amber-700"></i>Smart Trousers</h3>
-                    <p class="text-sm text-gray-600 max-w-2xl">Refined trousers in premium cuts and versatile neutrals.</p>
-                </div>
-                <div class="menu-grid grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-                <div class="menu-item bg-gradient-to-b from-amber-50 to-amber-100 p-4 rounded-lg shadow-sm hover:shadow-lg transform transition-transform hover:-translate-y-1">
-                    <img class="w-full h-40 object-cover rounded-lg" src="images/loopless-trousers.jpg.jpg" alt="Smart loopless trousers - black">
-                    <div class="info"></div>
-                </div>
-                <div class="menu-item bg-gradient-to-b from-amber-50 to-amber-100 p-4 rounded-lg shadow-sm hover:shadow-lg transform transition-transform hover:-translate-y-1">
-                    <img class="w-full h-40 object-cover rounded-lg" src="images/loopless-blue.jpg" alt="Smart loopless trousers - charcoal gray">
-                    <div class="info"></div>
-                </div>
-                <div class="menu-item bg-gradient-to-b from-amber-50 to-amber-100 p-4 rounded-lg shadow-sm hover:shadow-lg transform transition-transform hover:-translate-y-1">
-                    <img class="w-full h-40 object-cover rounded-lg" src="images/loopless-black.jpg" alt="Smart loopless trousers - dark blue">
-                    <div class="info"></div>
-                </div>
-                <div class="menu-item bg-gradient-to-b from-amber-50 to-amber-100 p-4 rounded-lg shadow-sm hover:shadow-lg transform transition-transform hover:-translate-y-1">
-                    <img class="w-full h-40 object-cover rounded-lg" src="images/loopless-charcoal.jpg" alt="Smart loopless trousers - light blue">
-                    <div class="info"></div>
-                </div>
+      <section class="product-section" id="smart-polo-shirts" aria-labelledby="polos-title">
+        <div class="product-heading"><div><p class="eyebrow">Easy refinement</p><h3 id="polos-title">Polo shirts</h3></div><p>Clean lines for smart, relaxed dressing.</p></div>
+        <div class="product-grid">
+          <article class="product-card"><img src="images/shirt1 (1).jpg.jpg" alt="Blue polo shirt" loading="lazy" decoding="async"><div class="product-info"><h4>Blue polo shirt</h4><a class="product-link" data-product="Blue polo shirt" href="https://wa.me/260966406892">Ask about this piece <span aria-hidden="true">→</span></a></div></article>
+          <article class="product-card"><img src="images/shirt1 (2).jpg.jpg" alt="White polo shirt" loading="lazy" decoding="async"><div class="product-info"><h4>White polo shirt</h4><a class="product-link" data-product="White polo shirt" href="https://wa.me/260966406892">Ask about this piece <span aria-hidden="true">→</span></a></div></article>
+          <article class="product-card"><img src="images/shirt1 (3).jpg.jpg" alt="Dark blue polo shirt" loading="lazy" decoding="async"><div class="product-info"><h4>Dark blue polo shirt</h4><a class="product-link" data-product="Dark blue polo shirt" href="https://wa.me/260966406892">Ask about this piece <span aria-hidden="true">→</span></a></div></article>
+        </div>
+      </section>
 
-                <div class="menu-item bg-gradient-to-b from-amber-50 to-amber-100 p-4 rounded-lg shadow-sm hover:shadow-lg transform transition-transform hover:-translate-y-1">
-                    <img class="w-full h-40 object-cover rounded-lg" src="images/jersey-blue.jpg" alt="Smart looped trousers - black">
-                    <div class="info"></div>
-                </div>
-                <div class="menu-item bg-gradient-to-b from-amber-50 to-amber-100 p-4 rounded-lg shadow-sm hover:shadow-lg transform transition-transform hover:-translate-y-1">
-                    <img class="w-full h-40 object-cover rounded-lg" src="images/jersey-darkb.jpg" alt="Smart looped trousers - charcoal gray">
-                    <div class="info"></div>
-                </div>
-                <div class="menu-item bg-gradient-to-b from-amber-50 to-amber-100 p-4 rounded-lg shadow-sm hover:shadow-lg transform transition-transform hover:-translate-y-1">
-                    <img class="w-full h-40 object-cover rounded-lg" src="images/jersey-brown.jpg" alt="Smart looped trousers - dark blue">
-                    <div class="info"></div>
-                </div>
-                <div class="menu-item bg-gradient-to-b from-amber-50 to-amber-100 p-4 rounded-lg shadow-sm hover:shadow-lg transform transition-transform hover:-translate-y-1">
-                    <img class="w-full h-40 object-cover rounded-lg" src="images/jersey-grey.jpg" alt="Smart looped trousers - light blue">
-                    <div class="info"></div>
-                </div>
-                </div>
-            </section>
+      <section class="product-section" id="modest-long-dresses" aria-labelledby="dresses-title">
+        <div class="product-heading"><div><p class="eyebrow">Made for meaningful moments</p><h3 id="dresses-title">Modest dresses</h3></div><p>Graceful silhouettes with room to move.</p></div>
+        <div class="product-grid">
+          <article class="product-card"><img src="images/dress5.jpg.png" alt="Navy modest long dress" loading="lazy" decoding="async"><div class="product-info"><h4>Navy long dress</h4><a class="product-link" data-product="Navy long dress" href="https://wa.me/260966406892">Ask about this piece <span aria-hidden="true">→</span></a></div></article>
+          <article class="product-card"><img src="images/dress1.jpg.png" alt="Emerald modest long dress" loading="lazy" decoding="async"><div class="product-info"><h4>Emerald long dress</h4><a class="product-link" data-product="Emerald long dress" href="https://wa.me/260966406892">Ask about this piece <span aria-hidden="true">→</span></a></div></article>
+          <article class="product-card"><img src="images/dress2.jpg.png" alt="Wine modest long dress" loading="lazy" decoding="async"><div class="product-info"><h4>Wine long dress</h4><a class="product-link" data-product="Wine long dress" href="https://wa.me/260966406892">Ask about this piece <span aria-hidden="true">→</span></a></div></article>
+          <article class="product-card"><img src="images/dress3.jpg.png" alt="Charcoal modest long dress" loading="lazy" decoding="async"><div class="product-info"><h4>Charcoal long dress</h4><a class="product-link" data-product="Charcoal long dress" href="https://wa.me/260966406892">Ask about this piece <span aria-hidden="true">→</span></a></div></article>
+          <article class="product-card"><img src="images/dress4.jpg.png" alt="Blue modest long dress" loading="lazy" decoding="async"><div class="product-info"><h4>Blue long dress</h4><a class="product-link" data-product="Blue long dress" href="https://wa.me/260966406892">Ask about this piece <span aria-hidden="true">→</span></a></div></article>
+          <article class="product-card"><img src="images/dress6.jpg.png" alt="Dusty rose modest long dress" loading="lazy" decoding="async"><div class="product-info"><h4>Dusty rose long dress</h4><a class="product-link" data-product="Dusty rose long dress" href="https://wa.me/260966406892">Ask about this piece <span aria-hidden="true">→</span></a></div></article>
+        </div>
+      </section>
 
-            <section id="smart-polo-shirts" class="hidden collection-section space-y-6">
-                <div class="section-header space-y-2">
-                    <h3 class="text-xl font-semibold flex items-center gap-2" style="font-family: 'Playfair Display', serif;"><i class="fas fa-tshirt text-amber-700"></i>Smart Polo Shirts</h3>
-                    <p class="text-sm text-gray-600 max-w-2xl">Smart polos with crisp silhouettes and wearable colors.</p>
-                </div>
-                <div class="menu-grid grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-                <div class="menu-item bg-gradient-to-b from-amber-50 to-amber-100 p-4 rounded-lg shadow-sm hover:shadow-lg transform transition-transform hover:-translate-y-1">
-                    <img class="w-full h-40 object-cover rounded-lg" src="images/shirt1 (1).jpg.jpg" alt="Smart polo shirt - blue">
-                    <div class="info"></div>
-                </div>
-                <div class="menu-item bg-gradient-to-b from-amber-50 to-amber-100 p-4 rounded-lg shadow-sm hover:shadow-lg transform transition-transform hover:-translate-y-1">
-                    <img class="w-full h-40 object-cover rounded-lg" src="images/shirt1 (2).jpg.jpg" alt="Smart polo shirt - white">
-                    <div class="info"></div>
-                </div>
-                <div class="menu-item bg-gradient-to-b from-amber-50 to-amber-100 p-4 rounded-lg shadow-sm hover:shadow-lg transform transition-transform hover:-translate-y-1">
-                    <img class="w-full h-40 object-cover rounded-lg" src="images/shirt1 (1).jpg.jpg" alt="Smart polo shirt - black">
-                    <div class="info"></div>
-                </div>
-                <div class="menu-item bg-gradient-to-b from-amber-50 to-amber-100 p-4 rounded-lg shadow-sm hover:shadow-lg transform transition-transform hover:-translate-y-1">
-                    <img class="w-full h-40 object-cover rounded-lg" src="images/shirt1 (3).jpg.jpg" alt="Smart polo shirt - dark blue">
-                    <div class="info"></div>
-                </div>
-                </div>
-            </section> 
+      <section class="product-section" id="smart-shoes" aria-labelledby="shoes-title">
+        <div class="product-heading"><div><p class="eyebrow">The finishing touch</p><h3 id="shoes-title">Smart shoes</h3></div><p>Polished footwear for work and occasion.</p></div>
+        <div class="product-grid">
+          <article class="product-card"><img src="images/shoe-black.jpg" alt="Black formal shoes" loading="lazy" decoding="async"><div class="product-info"><h4>Classic black shoes</h4><a class="product-link" data-product="Classic black shoes" href="https://wa.me/260966406892">Ask about this piece <span aria-hidden="true">→</span></a></div></article>
+          <article class="product-card"><img src="images/shoe-new.jpg" alt="Brown formal shoes" loading="lazy" decoding="async"><div class="product-info"><h4>Brown formal shoes</h4><a class="product-link" data-product="Brown formal shoes" href="https://wa.me/260966406892">Ask about this piece <span aria-hidden="true">→</span></a></div></article>
+          <article class="product-card"><img src="images/black1.jpg.jpg" alt="Black leather shoes" loading="lazy" decoding="async"><div class="product-info"><h4>Black leather shoes</h4><a class="product-link" data-product="Black leather shoes" href="https://wa.me/260966406892">Ask about this piece <span aria-hidden="true">→</span></a></div></article>
+          <article class="product-card"><img src="images/black-last.jpg.jpg" alt="Brown leather shoes" loading="lazy" decoding="async"><div class="product-info"><h4>Brown leather shoes</h4><a class="product-link" data-product="Brown leather shoes" href="https://wa.me/260966406892">Ask about this piece <span aria-hidden="true">→</span></a></div></article>
+        </div>
+      </section>
+      <p class="availability-note">Product availability and pricing may change. Please contact us to confirm current details before placing an order.</p>
+    </section>
 
-            <section id="modest-long-dresses" class="hidden collection-section space-y-6">
-                <div class="section-header space-y-2">
-                    <h3 class="text-xl font-semibold flex items-center gap-2" style="font-family: 'Playfair Display', serif;"><i class="fas fa-gem text-amber-700"></i>Modest Long Dresses</h3>
-                    <p class="text-sm text-gray-600 max-w-2xl">Elegant long dresses designed for comfort and grace.</p>
-                </div>
-                <div class="menu-grid grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-                <div class="menu-item bg-gradient-to-b from-amber-50 to-amber-100 p-4 rounded-lg shadow-sm hover:shadow-lg transform transition-transform hover:-translate-y-1">
-                    <img class="w-full h-40 object-cover rounded-lg" src="images/dress5.jpg.png" alt="Modest long dress - navy">
-                    <div class="info"></div>
-                </div>
-                <div class="menu-item bg-gradient-to-b from-amber-50 to-amber-100 p-4 rounded-lg shadow-sm hover:shadow-lg transform transition-transform hover:-translate-y-1">
-                    <img class="w-full h-40 object-cover rounded-lg" src="images/dress1.jpg.png" alt="Modest long dress - emerald">
-                    <div class="info"></div>
-                </div>
-                <div class="menu-item bg-gradient-to-b from-amber-50 to-amber-100 p-4 rounded-lg shadow-sm hover:shadow-lg transform transition-transform hover:-translate-y-1">
-                    <img class="w-full h-40 object-cover rounded-lg" src="images/dress2.jpg.png" alt="Modest long dress - wine">
-                    <div class="info"></div>
-                </div>
-                <div class="menu-item bg-gradient-to-b from-amber-50 to-amber-100 p-4 rounded-lg shadow-sm hover:shadow-lg transform transition-transform hover:-translate-y-1">
-                    <img class="w-full h-40 object-cover rounded-lg" src="images/dress3.jpg.png" alt="Modest long dress - charcoal">
-                    <div class="info"></div>
-                </div>
-                <div class="menu-item bg-gradient-to-b from-amber-50 to-amber-100 p-4 rounded-lg shadow-sm hover:shadow-lg transform transition-transform hover:-translate-y-1">
-                    <img class="w-full h-40 object-cover rounded-lg" src="images/dress4.jpg.png" alt="Modest long dress - navy blue">
-                    <div class="info"></div>
-                </div>
-                <div class="menu-item bg-gradient-to-b from-amber-50 to-amber-100 p-4 rounded-lg shadow-sm hover:shadow-lg transform transition-transform hover:-translate-y-1">
-                    <img class="w-full h-40 object-cover rounded-lg" src="images/dress6.jpg.png" alt="Modest long dress - dusty rose">
-                    <div class="info"></div>
-                </div>
-                </div>
-            </section>
+    <section class="story-section" id="our-story" aria-labelledby="story-title">
+      <div class="story-image" role="img" aria-label="A featured look from the Chiphynest collection"></div>
+      <div class="story-copy">
+        <p class="eyebrow">A more personal way to dress</p>
+        <h2 id="story-title">Style with care. Wear with confidence.</h2>
+        <p>Chiphynest Wardrobe brings together refined everyday pieces, modest occasionwear and thoughtful styling support. Our goal is simple: help you find clothing that feels comfortable, considered and true to you.</p>
+        <a class="text-link" href="https://wa.me/260966406892?text=Hello%20Chiphynest%20Wardrobe%2C%20I%20would%20like%20help%20choosing%20an%20outfit." target="_blank" rel="noopener noreferrer">Talk to a stylist <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
 
-            <section id="smart-shoes" class="hidden collection-section space-y-6">
-                <div class="section-header space-y-2">
-                    <h3 class="text-xl font-semibold flex items-center gap-2" style="font-family: 'Playfair Display', serif;"><i class="fas fa-shoe-prints text-amber-700"></i>Smart Shoes</h3>
-                    <p class="text-sm text-gray-600 max-w-2xl">Stylish footwear crafted for formal and semi-formal wear.</p>
-                </div>
-                <div class="menu-grid grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
-                <div class="menu-item bg-gradient-to-b from-amber-50 to-amber-100 p-4 rounded-lg shadow-sm hover:shadow-lg transform transition-transform hover:-translate-y-1">
-                    <img class="w-full h-40 object-cover rounded-lg" src="images/shoe-black.jpg" alt="Smart shoe - black">
-                    <div class="info"></div>
-                </div>
-                <div class="menu-item bg-gradient-to-b from-amber-50 to-amber-100 p-4 rounded-lg shadow-sm hover:shadow-lg transform transition-transform hover:-translate-y-1">
-                    <img class="w-full h-48 object-cover rounded-lg" src="images/shoe-new.jpg" alt="Smart shoe - brown">
-                    <div class="info"></div>
-                </div>
-                <div class="menu-item bg-gradient-to-b from-amber-50 to-amber-100 p-4 rounded-lg shadow-sm hover:shadow-lg transform transition-transform hover:-translate-y-1">
-                    <img class="w-full h-40 object-cover rounded-lg" src="images/black1.jpg.jpg" alt="Smart shoe - black leather">
-                    <div class="info"></div>
-                </div>
-                <div class="menu-item bg-gradient-to-b from-amber-50 to-amber-100 p-4 rounded-lg shadow-sm hover:shadow-lg transform transition-transform hover:-translate-y-1">
-                    <img class="w-full h-40 object-cover rounded-lg" src="images/black-last.jpg.jpg" alt="Smart shoe - brown leather">
-                    <div class="info"></div>
-                </div>
-                </div>
-            </section>
-            <section class="mt-6 rounded-3xl border border-[#334155] bg-[#111827] p-4 shadow-sm sm:p-6" aria-labelledby="faq-heading">
-                <h3 id="faq-heading" class="text-xl font-semibold text-[#F7EFE7]" style="font-family: 'Playfair Display', serif;">Frequently Asked Questions</h3>
-                <div class="mt-4 space-y-3">
-                    <div class="faq-item rounded-2xl border border-[#475569] bg-[#1F2937]">
-                        <button class="faq-question flex w-full items-center justify-between px-4 py-3 text-left font-semibold text-[#F7EFE7]" type="button">
-                            <span>Do you offer custom sizing?</span>
-                            <i class="fas fa-plus text-[#E8C8A4]"></i>
-                        </button>
-                        <div class="faq-answer hidden px-4 pb-4 text-sm text-[#D1D5DB]">Yes, we can guide you with tailored sizing options depending on the collection and your preferences.</div>
-                    </div>
-                    <div class="faq-item rounded-2xl border border-[#475569] bg-[#1F2937]">
-                        <button class="faq-question flex w-full items-center justify-between px-4 py-3 text-left font-semibold text-[#F7EFE7]" type="button">
-                            <span>How quickly do orders get processed?</span>
-                            <i class="fas fa-plus text-[#E8C8A4]"></i>
-                        </button>
-                        <div class="faq-answer hidden px-4 pb-4 text-sm text-[#D1D5DB]">Most inquiries are responded to within 1–3 business days with next steps and availability details.</div>
-                    </div>
-                    <div class="faq-item rounded-2xl border border-[#475569] bg-[#1F2937]">
-                        <button class="faq-question flex w-full items-center justify-between px-4 py-3 text-left font-semibold text-[#F7EFE7]" type="button">
-                            <span>Can I visit the boutique in person?</span>
-                            <i class="fas fa-plus text-[#E8C8A4]"></i>
-                        </button>
-                        <div class="faq-answer hidden px-4 pb-4 text-sm text-[#D1D5DB]">The boutique is still online but you can make for private wardrobe consultations and collection previews.</div>
-                    </div>
-                </div>
-            </section>
-            <p class="mt-8 text-center sm:mt-10">
-                <a class="inline-flex items-center justify-center gap-2 text-amber-900 font-semibold hover:text-amber-700" href="https://www.instagram.com/" target="_blank"><i class="fab fa-instagram"></i>View our daily available options on Instagram</a>
-            </p>
-            <hr class="my-8 border-amber-200 sm:my-10">
-            <section class="inquiry-section border border-[#475569] bg-[#111827] p-4 rounded-3xl shadow-lg sm:p-6" aria-labelledby="inquiry-form-heading">
-                <div class="flex items-center gap-3 mb-6">
-                    <i class="fas fa-envelope-open-text text-[#E8C8A4] text-xl" aria-hidden="true"></i>
-                    <h2 id="inquiry-form-heading" class="text-2xl font-semibold text-[#F7EFE7]" style="font-family: 'Playfair Display', serif;">Boutique Inquiry Form</h2>
-                </div>
-                <div class="mb-6 rounded-2xl border border-[#475569] bg-[#1F2937] p-4">
-                    <h3 class="text-lg font-semibold text-[#E8C8A4]">Choice yabwino ni pameno pano pa CHIPHYNEST</h3>
-                    <p id="demo-status" class="hidden text-sm text-[#D1D5DB]">Loading collection preview...</p>
-                    <div id="featured-card" class="mt-3 rounded-2xl bg-white p-4 shadow-sm"></div>
-                    <div class="mt-4 flex flex-col gap-3 sm:flex-row">
-                        <button id="show-featured-btn" class="w-full rounded-full bg-[#9A6038] px-6 py-3 text-white font-semibold shadow-lg transition hover:bg-[#7A4727] focus:outline-none focus:ring-2 focus:ring-[#A66A3F] focus:ring-offset-2" type="button">Show Next Collection</button>
-                        <button id="style-preview-btn" class="w-full rounded-full border border-[#CBA98A] bg-white px-6 py-3 font-semibold text-[#7A4727] shadow-sm transition hover:bg-[#F8EFE4] focus:outline-none focus:ring-2 focus:ring-[#A66A3F] focus:ring-offset-2" type="button">Change Color & Image</button>
-                    </div>
-                </div>
-                <form id="inquiry-form" action="#" method="POST" class="space-y-4" novalidate>
-                    <fieldset class="space-y-4">
-                        <legend class="sr-only">Contact Information and Preferences</legend>
-                        
-                        <div class="form-group space-y-2">
-                            <label class="block text-sm font-medium text-[#F7EFE7]" for="customer-name">Name <span class="text-[#FCA5A5]" aria-label="required">*</span></label>
-                            <input 
-                                class="w-full rounded-xl border border-[#CBA98A] bg-[#FFFDF9] px-4 py-3 text-[#1F2937] placeholder:text-[#9CA3AF] transition focus:border-[#9A6038] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#D8C7AD]" 
-                                type="text" 
-                                id="customer-name" 
-                                name="name" 
-                                placeholder="Enter your full name" 
-                                required
-                                aria-describedby="name-help"
-                                aria-required="true">
-                            <p id="name-help" class="text-xs text-[#D1D5DB]">Please enter your full name</p>
-                        </div>
-                        
-                        <div class="form-group space-y-2">
-                            <label class="block text-sm font-medium text-[#F7EFE7]" for="customer-email">Email <span class="text-[#FCA5A5]" aria-label="required">*</span></label>
-                            <input 
-                                class="w-full rounded-xl border border-[#CBA98A] bg-[#FFFDF9] px-4 py-3 text-[#1F2937] placeholder:text-[#9CA3AF] transition focus:border-[#9A6038] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#D8C7AD]" 
-                                type="email" 
-                                id="customer-email" 
-                                name="email" 
-                                placeholder="your.email@example.com" 
-                                required
-                                aria-describedby="email-help"
-                                aria-required="true">
-                            <p id="email-help" class="text-xs text-[#D1D5DB]">We'll use this to contact you about your inquiry</p>
-                        </div>
-                        
-                        <div class="form-group space-y-2">
-                            <label class="block text-sm font-medium text-[#F7EFE7]" for="interest">Interested In <span class="text-[#FCA5A5]" aria-label="required">*</span></label>
-                            <select 
-                                class="w-full rounded-xl border border-[#CBA98A] bg-[#FFFDF9] px-4 py-3 text-[#1F2937] transition focus:border-[#9A6038] focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#D8C7AD]" 
-                                id="interest" 
-                                name="interest"
-                                required
-                                aria-describedby="interest-help"
-                                aria-required="true">
-                                <option value="" disabled selected>Select a collection</option>
-                                <option value="trousers">Smart Trousers</option>
-                                <option value="polos">Smart Polo Shirts</option>
-                                <option value="dresses">Modest Long Dresses</option>
-                                <option value="shoes">Smart Shoes</option>
-                            </select>
-                            <p id="interest-help" class="text-xs text-[#D1D5DB]">Choose the collection you're most interested in</p>
-                        </div>
-                    </fieldset>
-                    
-                    <div id="form-message" class="hidden rounded-xl border border-[#D8C7AD] bg-[#FFFDF9] p-3 text-sm text-[#7A4727]" aria-live="polite"></div>
-                    <button 
-                        class="w-full rounded-full bg-[#1F2937] px-6 py-3 text-white font-semibold shadow-lg transition hover:bg-[#A66A3F] focus:outline-none focus:ring-2 focus:ring-[#A66A3F] focus:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed" 
-                        type="submit"
-                        aria-label="Submit your boutique inquiry form">
-                        Submit Request
-                    </button>
-                </form>
-            </section>
-        </main>
-        <footer class="mt-12 bg-[#111827] text-[#FFF8F1] py-8" role="contentinfo">
-            <div class="container mx-auto px-4 text-center">
-                <section id="contact" class="mx-auto mb-6 max-w-2xl rounded-3xl border border-[#C9A879] bg-[#1F2937] p-6">
-                    <h3 class="text-xl font-semibold text-[#F7EFE7]" style="font-family: 'Playfair Display', serif;">Contact Us</h3>
-                    <p class="mt-2 text-sm text-[#D9D2C9]">Reach out for wardrobe guidance, styling support, or collection inquiries.</p>
-                    <p class="mt-4 text-lg font-semibold text-[#E8C8A4]">Phone: 0966406892</p>
-                    <a class="mt-3 inline-flex items-center justify-center gap-2 rounded-full bg-[#15803D] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#166534]" href="https://wa.me/0966406892" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i>Chat on WhatsApp</a>
-                </section>
-                <p class="text-sm text-[#F7EFE7]">&copy; 2026 CHIPHYNEST WARDROBE. All rights reserved.</p>
-                <p class="text-xs mt-2 text-[#B8C0CC]">Crafted with care for dignified wardrobes.</p>
-            </div>
-        </footer>
-        <script src="script.js"></script>
-    </body>
+    <section class="section shopping-section" id="how-to-shop" aria-labelledby="shopping-title">
+      <div class="section-heading">
+        <p class="eyebrow">A simple, personal process</p>
+        <h2 id="shopping-title">How to shop</h2>
+        <p>We’ll help you confirm the details before you decide.</p>
+      </div>
+      <div class="steps-grid">
+        <article><span>01</span><h3>Explore the collection</h3><p>Browse the styles above and choose a piece you’d like to know more about.</p></article>
+        <article><span>02</span><h3>Ask us on WhatsApp</h3><p>Send your question about sizing, current availability or pricing directly to our team.</p></article>
+        <article><span>03</span><h3>Confirm before ordering</h3><p>We’ll discuss the available options and next steps with you before you place an order.</p></article>
+      </div>
+    </section>
+
+    <section class="faq-section" id="faq" aria-labelledby="faq-title">
+      <div class="section-heading">
+        <p class="eyebrow">Good to know</p>
+        <h2 id="faq-title">Frequently asked questions</h2>
+      </div>
+      <div class="faq-list">
+        <details><summary>How do I check if an item is available?</summary><p>Use an “Ask about this piece” link or contact us on WhatsApp. We’ll confirm current availability with you.</p></details>
+        <details><summary>Where can I find prices and sizing details?</summary><p>Send us an enquiry about the item you’re interested in and we’ll share the latest details directly.</p></details>
+        <details><summary>Can I get help putting an outfit together?</summary><p>Yes. Start a styling conversation on WhatsApp and tell us about the occasion and the look you have in mind.</p></details>
+        <details><summary>How are orders and delivery arranged?</summary><p>Please contact us before paying. We’ll confirm the item, price and any delivery or collection arrangements directly with you.</p></details>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="contact-intro">
+        <p class="eyebrow">We’re here to help</p>
+        <h2 id="contact-title">Let’s find your next favourite.</h2>
+        <p>Questions about a piece or need styling advice? Start a conversation with Chiphynest Wardrobe.</p>
+        <a class="contact-phone" href="tel:+260966406892">+260 966 406 892</a>
+        <a class="button button-light" href="https://wa.me/260966406892?text=Hello%20Chiphynest%20Wardrobe%2C%20I%20have%20a%20question." target="_blank" rel="noopener noreferrer">Message us on WhatsApp <span aria-hidden="true">→</span></a>
+      </div>
+      <noscript><p class="noscript-note">The quick enquiry form requires JavaScript. You can still <a href="https://wa.me/260966406892">contact us on WhatsApp</a>.</p></noscript>
+      <form class="inquiry-form" id="inquiry-form" method="post" hidden>
+        <h3>Send a quick enquiry</h3>
+        <p class="form-intro">Complete the details below to prepare a message in WhatsApp.</p>
+        <label for="customer-name">Your name</label>
+        <input id="customer-name" name="name" type="text" autocomplete="name" maxlength="80" required>
+        <label for="interest">What are you interested in?</label>
+        <select id="interest" name="interest" required>
+          <option value="" selected disabled>Choose a collection</option>
+          <option>Smart trousers</option>
+          <option>Polo shirts</option>
+          <option>Modest dresses</option>
+          <option>Smart shoes</option>
+          <option>Styling advice</option>
+        </select>
+        <label for="customer-message">How can we help? <span>(optional)</span></label>
+        <textarea id="customer-message" name="message" rows="3" maxlength="500" placeholder="Share an item, size or occasion you have in mind."></textarea>
+        <p class="privacy-note">This website doesn’t store your enquiry. Your message opens in WhatsApp for you to review and send.</p>
+        <div class="form-message" id="form-message" role="status" aria-live="polite"></div>
+        <button class="button button-dark" type="submit">Continue to WhatsApp <span aria-hidden="true">→</span></button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand brand-footer" href="#home" aria-label="Chiphynest Wardrobe, back to top">
+      <span class="brand-mark" aria-hidden="true">C</span>
+      <span class="brand-copy"><span class="brand-name">CHIPHYNEST</span><span class="brand-subtitle">WARDROBE</span></span>
+    </a>
+    <p>Dressing with dignity, designed for you.</p>
+    <div class="footer-links"><a href="#collections">Collections</a><a href="#how-to-shop">How to shop</a><a href="#contact">Contact</a><a href="#privacy-note">Privacy</a></div>
+    <details class="footer-privacy" id="privacy-note"><summary>Privacy notice</summary><p>This static website does not store form submissions or use an account system. If you choose to continue an enquiry, the message opens in WhatsApp; WhatsApp’s own privacy terms apply when you use that service.</p></details>
+    <p class="copyright">&copy; <span id="current-year">2026</span> Chiphynest Wardrobe. All rights reserved.</p>
+  </footer>
+  <script src="script.js" defer></script>
+</body>
 </html>
